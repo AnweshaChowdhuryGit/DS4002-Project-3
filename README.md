@@ -1,5 +1,15 @@
 # DS4002 Project 3: Airbnb Photo Quality and Nightly Price in NYC
 
+The $300 Photo Question
+
+Read in this order:
+
+1. Hook_Document.pdf: the scenario and your mission (1 page)
+2. Rubric.pdf: exactly what to deliver and how it is judged
+3. SUPPLEMENTAL_MATERIALS: context
+4. SUPPLEMENTAL_MATERIALS: papers and documentation
+5. The "Instructions for reproducing" section below, then the SCRIPTS/ folder
+
 This project tests whether the quality of an Airbnb listing's main photo is related to its nightly price in New York City. A random sample of about 2,000 listings from the Inside Airbnb NYC scrape (September 2026) is used. Each listing's main photo is scored by three image-quality models (MUSIQ-KonIQ, MUSIQ-AVA and CLIP-IQA), and nested regression models predict log nightly price from listing details with and without the photo scores.
 
 ## Contents of this repository

@@ -125,7 +125,7 @@ All commands are run in a terminal **from the top-level repository folder** (`DS
 ### Step 1: Get the repository
 
 ```bash
-git clone https://github.com/Surya-Vemulapalli/DS4002-Project-3.git
+git clone https://github.com/AnweshaChowdhuryGit/DS4002-Project-3/tree/main
 cd DS4002-Project-3
 ```
 

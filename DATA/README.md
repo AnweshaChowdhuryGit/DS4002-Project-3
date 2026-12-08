@@ -7,7 +7,7 @@ DATA/
 ├── README.md                     This file (metadata)
 ├── raw/
 │   └── listings.csv              Initial data: Inside Airbnb NYC listings, September 2026 scrape
-├── photos/                       Main listing photos, <id>.jpg (NOT in the repo; downloaded by script 01)
+├── photos/                       Main listing photos, <id>.jpg (NOT in the repo; downloaded by script 01) LINK TO PHOTOS: Download "listings.csv.gsv under New York City, New York here https://insideairbnb.com/get-the-data/
 ├── intermediate/
 │   ├── sample_listings.csv       Sample of listings with a usable photo (script 01)
 │   └── photo_scores.csv          Photo-quality scores for each sampled listing (script 02)
